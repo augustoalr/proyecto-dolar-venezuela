@@ -1,7 +1,7 @@
 window.data = {
   "dolar_oficial": 120.4239,
-  "ultima_actualizacion_hora": "17:53:32",
-  "binancep2p": 1086.5588,
+  "ultima_actualizacion_hora": "21:18:12",
+  "binancep2p": 1093.6121,
   "btc": 46390.24,
   "ultima_actualizacion_fecha": "23/12/2026",
   "bcv": 949.2226
